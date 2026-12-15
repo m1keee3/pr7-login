@@ -13,7 +13,6 @@ module.exports = defineConfig({
   reporter: [
     ['list'],
     ['junit', { outputFile: path.join(runDirectory, 'junit.xml') }],
-    ['html', { outputFolder: path.join(runDirectory, 'html'), open: 'never' }],
   ],
   outputDir: path.join(runDirectory, 'attachments'),
   use: {
