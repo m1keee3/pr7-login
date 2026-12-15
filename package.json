@@ -1,0 +1,14 @@
+{
+  "name": "pr7-login-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright checks for the login flow in OWASP Juice Shop, PR7 team 3",
+  "scripts": {
+    "test": "playwright test",
+    "test:run1": "REPORT_RUN=run-1 playwright test",
+    "test:run2": "REPORT_RUN=run-2 playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0"
+  }
+}

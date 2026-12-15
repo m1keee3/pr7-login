@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="3.370342">
+<testsuite name="login.spec.js" timestamp="2026-12-15T13:54:29.964Z" hostname="" tests="3" failures="0" skipped="0" time="7.434" errors="0">
+<testcase name="JS-TC-01 — вход с корректными данными" classname="login.spec.js" time="2.927">
+</testcase>
+<testcase name="JS-TC-02 — вход недоступен при пустых обязательных полях" classname="login.spec.js" time="1.795">
+</testcase>
+<testcase name="JS-TC-03 — неверный пароль показывает сообщение об ошибке" classname="login.spec.js" time="2.712">
+</testcase>
+</testsuite>
+</testsuites>
